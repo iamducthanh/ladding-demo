@@ -3,132 +3,256 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>MoonHair — Một khoảng dừng. Một vẻ đẹp riêng.</title>
-  <meta name="description" content="MoonHair — Women's Hair Salon. Dịch vụ, cảm hứng tóc và đặt lịch hẹn." />
+  <title>MoonHair — Salon tóc nữ | Một khoảng dừng. Một vẻ đẹp riêng.</title>
+  <meta name="description" content="MoonHair — Women's Hair Salon. Dịch vụ cắt, nhuộm, uốn & phục hồi tóc chuyên nghiệp. Tư vấn tận tâm, đặt lịch dễ dàng." />
+  <meta name="theme-color" content="#85514f" />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="MoonHair — Salon tóc nữ" />
+  <meta property="og:description" content="Một khoảng dừng. Một vẻ đẹp riêng." />
+  <meta property="og:type" content="website" />
+
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Be+Vietnam+Pro:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Be+Vietnam+Pro:wght@300;400;500;600&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
+  <!-- ================= ANNOUNCEMENT BAR ================= -->
+  <div class="topbar">
+    <div class="container topbar-inner">
+      <span class="topbar-item">✷ Nhận tư vấn miễn phí trước mỗi buổi hẹn</span>
+      <span class="topbar-sep">·</span>
+      <span class="topbar-item">Mở cửa T2–CN · 09:00 – 20:00</span>
+      <span class="topbar-sep">·</span>
+      <span class="topbar-item">Đặt lịch trước để giữ chỗ yêu thích</span>
+    </div>
+  </div>
+
   <!-- ================= HEADER ================= -->
-  <header class="site-header">
+  <header class="site-header" id="siteHeader">
     <div class="container header-inner">
       <a href="#top" class="logo">moonhair</a>
-      <nav class="nav" aria-label="Điều hướng chính">
-        <a href="#services">Về MoonHair</a>
-        <a href="#services" class="is-active">Dịch vụ</a>
+      <nav class="nav" aria-label="Điều hướng chính" id="mainNav">
+        <a href="#about">Về MoonHair</a>
+        <a href="#services">Dịch vụ</a>
         <a href="#inspiration">Mẫu tóc</a>
+        <a href="#pricing">Bảng giá</a>
+        <a href="#team">Stylist</a>
         <a href="#booking">Liên hệ</a>
       </nav>
       <a href="#booking" class="btn btn-primary header-cta">Đặt lịch <span aria-hidden="true">→</span></a>
+      <button class="nav-toggle" id="navToggle" aria-label="Mở menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
     </div>
   </header>
 
   <main id="top">
-    <!-- ================= PAGE 1: SERVICES ================= -->
-    <section id="services" class="page">
+    <!-- ================= HERO ================= -->
+    <section class="hero-section" id="hero">
       <div class="container">
-        <!-- Hero -->
-        <div class="section-divider-top"></div>
-        <p class="eyebrow">DỊCH VỤ&nbsp;&nbsp;/&nbsp;&nbsp;CHĂM SÓC &amp; TẠO KIỂU</p>
+        <p class="eyebrow reveal">DỊCH VỤ&nbsp;&nbsp;/&nbsp;&nbsp;CHĂM SÓC &amp; TẠO KIỂU</p>
         <div class="hero">
           <div class="hero-copy">
-            <h1 class="display">Đẹp từ mái tóc.<br />Tự tin từ bên trong.</h1>
-            <p class="lead">
+            <h1 class="display reveal">Đẹp từ mái tóc.<br />Tự tin từ bên trong.</h1>
+            <p class="lead reveal">
               Mỗi mái tóc có một câu chuyện. MoonHair cùng bạn
               tìm dịch vụ phù hợp với chất tóc, gương mặt và phong cách.
             </p>
-            <a href="#booking" class="btn btn-primary">Nhận tư vấn dịch vụ <span aria-hidden="true">→</span></a>
+            <div class="hero-actions reveal">
+              <a href="#booking" class="btn btn-primary">Nhận tư vấn dịch vụ <span aria-hidden="true">→</span></a>
+              <a href="#services" class="btn btn-ghost">Khám phá dịch vụ</a>
+            </div>
+            <ul class="hero-stats reveal">
+              <li><strong>7+</strong><span>năm đồng hành</span></li>
+              <li><strong>3.000+</strong><span>khách hài lòng</span></li>
+              <li><strong>4.9/5</strong><span>đánh giá trung bình</span></li>
+            </ul>
           </div>
-          <div class="hero-media">
+          <div class="hero-media reveal">
             <img src="assets/img0.jpeg" alt="Chân dung mái tóc mềm mại" class="hero-portrait" />
+            <div class="hero-badge">
+              <span class="hero-badge-mark">✦</span>
+              <span>Women's<br />Hair Salon</span>
+            </div>
           </div>
         </div>
+      </div>
+    </section>
 
-        <!-- Services list -->
-        <div class="rule"></div>
-        <p class="eyebrow">DÀNH CHO MÁI TÓC CỦA BẠN</p>
-        <h2 class="section-title">Một lựa chọn phù hợp, một thay đổi xứng đáng.</h2>
+    <!-- ================= MARQUEE ================= -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee-track">
+        <span>Cắt &amp; tạo kiểu</span><span>✦</span>
+        <span>Nhuộm thời trang</span><span>✦</span>
+        <span>Uốn &amp; phục hồi</span><span>✦</span>
+        <span>Chăm sóc chuyên sâu</span><span>✦</span>
+        <span>Tư vấn phong cách</span><span>✦</span>
+        <span>Cắt &amp; tạo kiểu</span><span>✦</span>
+        <span>Nhuộm thời trang</span><span>✦</span>
+        <span>Uốn &amp; phục hồi</span><span>✦</span>
+        <span>Chăm sóc chuyên sâu</span><span>✦</span>
+        <span>Tư vấn phong cách</span><span>✦</span>
+      </div>
+    </div>
+
+    <!-- ================= ABOUT ================= -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="about-grid">
+          <div class="reveal">
+            <p class="eyebrow">VỀ MOONHAIR</p>
+            <h2 class="section-title">Một khoảng dừng dành riêng cho bạn.</h2>
+            <p class="lead">
+              MoonHair là không gian nhỏ để bạn chậm lại giữa ngày bận rộn — nơi
+              mỗi mái tóc được lắng nghe trước khi được chăm sóc. Chúng tôi tin
+              vẻ đẹp bền lâu bắt đầu từ sự phù hợp, không phải xu hướng nhất thời.
+            </p>
+            <p class="muted">
+              Từ buổi tư vấn đầu tiên đến khâu hoàn thiện, stylist của Moon luôn
+              đồng hành để bạn hiểu mái tóc mình và biết cách giữ nét đẹp mỗi ngày.
+            </p>
+          </div>
+          <div class="value-cards reveal">
+            <div class="value-card">
+              <span class="value-icon">♥</span>
+              <h3>Tận tâm lắng nghe</h3>
+              <p>Hiểu mong muốn và chất tóc của bạn trước khi bắt đầu.</p>
+            </div>
+            <div class="value-card">
+              <span class="value-icon">✂</span>
+              <h3>Tay nghề tin cậy</h3>
+              <p>Stylist giàu kinh nghiệm, cập nhật kỹ thuật liên tục.</p>
+            </div>
+            <div class="value-card">
+              <span class="value-icon">✿</span>
+              <h3>Sản phẩm an toàn</h3>
+              <p>Ưu tiên dòng chăm sóc lành tính, thân thiện với tóc.</p>
+            </div>
+            <div class="value-card">
+              <span class="value-icon">✦</span>
+              <h3>Không gian thư thái</h3>
+              <p>Một chốn yên tĩnh để bạn thật sự nghỉ ngơi.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= SERVICES ================= -->
+    <section class="section section-alt" id="services">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">DÀNH CHO MÁI TÓC CỦA BẠN</p>
+          <h2 class="section-title">Một lựa chọn phù hợp, một thay đổi xứng đáng.</h2>
+          <p class="muted">Mỗi dịch vụ đều bắt đầu bằng buổi tư vấn để tìm giải pháp đúng với bạn.</p>
+        </div>
 
         <div class="service-grid">
-          <article class="service-card">
+          <article class="service-card reveal">
             <span class="service-num">01</span>
             <h3>Cắt &amp; tạo kiểu</h3>
             <p>Tạo dáng phù hợp gương mặt, giữ nét riêng trong từng đường cắt.</p>
             <ul class="check-list">
               <li>Tư vấn dáng tóc</li>
               <li>Cắt &amp; hoàn thiện kiểu tóc</li>
+              <li>Gợi ý cách tạo kiểu tại nhà</li>
             </ul>
             <p class="fineprint">Chi phí được xác nhận sau tư vấn</p>
             <a href="#booking" class="link-arrow">Chọn dịch vụ này <span aria-hidden="true">→</span></a>
           </article>
 
-          <article class="service-card">
+          <article class="service-card reveal">
             <span class="service-num">02</span>
             <h3>Nhuộm thời trang</h3>
             <p>Sắc màu hài hòa với làn da, từ tự nhiên đến nổi bật.</p>
             <ul class="check-list">
               <li>Tư vấn màu &amp; kiểm tra nền tóc</li>
               <li>Nhuộm &amp; hướng dẫn giữ màu</li>
+              <li>Chăm sóc dưỡng màu sau nhuộm</li>
             </ul>
             <p class="fineprint">Chi phí được xác nhận sau tư vấn</p>
             <a href="#booking" class="link-arrow">Chọn dịch vụ này <span aria-hidden="true">→</span></a>
           </article>
 
-          <article class="service-card">
+          <article class="service-card reveal">
             <span class="service-num">03</span>
             <h3>Uốn &amp; phục hồi</h3>
             <p>Nếp tóc mềm mại, bồng bềnh với cách chăm sóc phù hợp.</p>
             <ul class="check-list">
               <li>Đánh giá tình trạng tóc</li>
               <li>Tư vấn uốn hoặc phục hồi</li>
+              <li>Liệu trình dưỡng chuyên sâu</li>
             </ul>
             <p class="fineprint">Chi phí được xác nhận sau tư vấn</p>
             <a href="#booking" class="link-arrow">Chọn dịch vụ này <span aria-hidden="true">→</span></a>
           </article>
         </div>
 
-        <!-- Help block -->
-        <div class="rule"></div>
-        <div class="help-block">
+        <div class="help-block reveal">
           <div>
-            <h2 class="section-title">Không biết nên bắt đầu từ đâu?</h2>
-            <p class="lead">
+            <h3 class="help-title">Không biết nên bắt đầu từ đâu?</h3>
+            <p class="muted">
               Hãy mang theo một bức ảnh kiểu tóc bạn thích. MoonHair sẽ cùng bạn
               tìm phiên bản phù hợp nhất.
             </p>
           </div>
           <a href="#booking" class="btn btn-primary">Đặt lịch tư vấn <span aria-hidden="true">→</span></a>
         </div>
+      </div>
+    </section>
 
-        <div class="rule"></div>
-        <div class="pre-note">
-          <p class="eyebrow">TRƯỚC BUỔI HẸN</p>
-          <p class="note-title">Có cần chọn dịch vụ trước không?</p>
-          <p class="muted">Bạn có thể chọn “Cần tư vấn” khi đặt lịch để salon hỗ trợ lựa chọn.</p>
-          <p class="muted">Chi phí phụ thuộc vào độ dài, nền tóc và dịch vụ bạn lựa chọn.</p>
+    <!-- ================= PROCESS ================= -->
+    <section class="section" id="process">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">QUY TRÌNH TẠI MOON</p>
+          <h2 class="section-title">Bốn bước, một trải nghiệm trọn vẹn.</h2>
+        </div>
+        <div class="process-grid">
+          <div class="process-step reveal">
+            <span class="process-num">01</span>
+            <h3>Lắng nghe</h3>
+            <p>Trò chuyện để hiểu mong muốn, chất tóc và phong cách của bạn.</p>
+          </div>
+          <div class="process-step reveal">
+            <span class="process-num">02</span>
+            <h3>Tư vấn</h3>
+            <p>Gợi ý kiểu tóc, màu sắc và dịch vụ phù hợp nhất với bạn.</p>
+          </div>
+          <div class="process-step reveal">
+            <span class="process-num">03</span>
+            <h3>Thực hiện</h3>
+            <p>Stylist chăm chút từng chi tiết trong không gian thư thái.</p>
+          </div>
+          <div class="process-step reveal">
+            <span class="process-num">04</span>
+            <h3>Chăm sóc</h3>
+            <p>Hướng dẫn giữ nếp và dưỡng tóc để đẹp dài lâu.</p>
+          </div>
         </div>
       </div>
     </section>
 
-    <!-- ================= PAGE 2: INSPIRATION ================= -->
-    <section id="inspiration" class="page">
+    <!-- ================= INSPIRATION ================= -->
+    <section class="section section-alt" id="inspiration">
       <div class="container">
-        <div class="section-divider-top"></div>
-        <p class="eyebrow">THE MOON EDIT&nbsp;&nbsp;/&nbsp;&nbsp;CẢM HỨNG TÓC</p>
-        <h2 class="display display-sm">Tìm thấy một chút mình.</h2>
-        <p class="lead">Lưu một cảm hứng. Bắt đầu một diện mạo mới.</p>
+        <div class="section-head reveal">
+          <p class="eyebrow">THE MOON EDIT&nbsp;&nbsp;/&nbsp;&nbsp;CẢM HỨNG TÓC</p>
+          <h2 class="section-title">Tìm thấy một chút mình.</h2>
+          <p class="muted">Lưu một cảm hứng. Bắt đầu một diện mạo mới.</p>
+        </div>
 
-        <div class="filter-row" role="tablist" aria-label="Bộ lọc cảm hứng">
-          <button class="chip is-active" type="button">Tất cả</button>
-          <button class="chip" type="button">Tóc tự nhiên</button>
-          <button class="chip" type="button">Tóc uốn</button>
-          <button class="chip" type="button">Màu nhuộm</button>
+        <div class="filter-row reveal" role="tablist" aria-label="Bộ lọc cảm hứng">
+          <button class="chip is-active" type="button" data-filter="all">Tất cả</button>
+          <button class="chip" type="button" data-filter="natural">Tóc tự nhiên</button>
+          <button class="chip" type="button" data-filter="curly">Tóc uốn</button>
+          <button class="chip" type="button" data-filter="color">Màu nhuộm</button>
         </div>
 
         <div class="inspo-grid">
-          <figure class="inspo-card">
+          <figure class="inspo-card reveal" data-cat="natural color">
             <div class="inspo-media"><img src="assets/img1.jpeg" alt="Kiểu tóc sóng lơi mềm mại" /></div>
             <figcaption>
               <p class="eyebrow eyebrow-dark">01&nbsp;&nbsp;/&nbsp;&nbsp;SOFT WAVES</p>
@@ -138,7 +262,7 @@
             </figcaption>
           </figure>
 
-          <figure class="inspo-card">
+          <figure class="inspo-card reveal" data-cat="curly">
             <div class="inspo-media"><img src="assets/img2.jpeg" alt="Kiểu tóc xoăn bồng bềnh" /></div>
             <figcaption>
               <p class="eyebrow eyebrow-dark">02&nbsp;&nbsp;/&nbsp;&nbsp;CURLY MOOD</p>
@@ -147,16 +271,26 @@
               <a href="#booking" class="link-arrow">Tư vấn phong cách này <span aria-hidden="true">→</span></a>
             </figcaption>
           </figure>
+
+          <figure class="inspo-card reveal" data-cat="natural">
+            <div class="inspo-media"><img src="assets/img0.jpeg" alt="Kiểu tóc tự nhiên nhẹ nhàng" /></div>
+            <figcaption>
+              <p class="eyebrow eyebrow-dark">03&nbsp;&nbsp;/&nbsp;&nbsp;EVERYDAY GLOW</p>
+              <h3>Nhẹ nhàng cho mỗi ngày.</h3>
+              <p class="muted">Tóc buông · Dễ chăm sóc · Tự nhiên</p>
+              <a href="#booking" class="link-arrow">Tư vấn phong cách này <span aria-hidden="true">→</span></a>
+            </figcaption>
+          </figure>
         </div>
 
-        <div class="mood-banner">
+        <div class="mood-banner reveal">
           <p class="eyebrow eyebrow-light">YOUR HAIR, YOUR MOOD</p>
           <h3 class="mood-title">Kiểu tóc bạn thích, phiên bản dành cho bạn.</h3>
           <p class="mood-text">
             Kết quả thực tế tùy thuộc chất tóc và nền tóc.
             Trao đổi cùng stylist để chọn kiểu tóc dễ chăm sóc mỗi ngày.
           </p>
-          <a href="#booking" class="btn btn-primary">Nhận tư vấn <span aria-hidden="true">→</span></a>
+          <a href="#booking" class="btn btn-light">Nhận tư vấn <span aria-hidden="true">→</span></a>
         </div>
 
         <p class="fineprint center">
@@ -165,23 +299,134 @@
       </div>
     </section>
 
-    <!-- ================= PAGE 3: BOOKING ================= -->
-    <section id="booking" class="page">
+    <!-- ================= PRICING ================= -->
+    <section class="section" id="pricing">
       <div class="container">
-        <div class="section-divider-top"></div>
-        <p class="eyebrow">HẸN BẠN TẠI MOONHAIR</p>
-        <h2 class="display display-sm">Dành một buổi hẹn cho mình.</h2>
-        <p class="lead">Chia sẻ mong muốn của bạn. MoonHair sẽ liên hệ xác nhận lịch phù hợp.</p>
+        <div class="section-head reveal">
+          <p class="eyebrow">BẢNG GIÁ THAM KHẢO</p>
+          <h2 class="section-title">Minh bạch ngay từ đầu.</h2>
+          <p class="muted">Giá cuối phụ thuộc độ dài, nền tóc và dịch vụ cụ thể, được xác nhận sau tư vấn.</p>
+        </div>
 
-        <div class="steps">
+        <div class="pricing-grid">
+          <div class="price-card reveal">
+            <h3>Cắt &amp; tạo kiểu</h3>
+            <p class="price-from">từ <strong>200.000đ</strong></p>
+            <ul class="price-list">
+              <li>Tư vấn dáng tóc <span>miễn phí</span></li>
+              <li>Cắt &amp; tạo kiểu <span>200k+</span></li>
+              <li>Gội &amp; sấy tạo kiểu <span>120k+</span></li>
+            </ul>
+            <a href="#booking" class="link-arrow">Đặt dịch vụ <span aria-hidden="true">→</span></a>
+          </div>
+
+          <div class="price-card price-card-feature reveal">
+            <span class="price-tag">Được chọn nhiều</span>
+            <h3>Nhuộm thời trang</h3>
+            <p class="price-from">từ <strong>650.000đ</strong></p>
+            <ul class="price-list">
+              <li>Nhuộm phủ / thời trang <span>650k+</span></li>
+              <li>Highlight / Balayage <span>1.200k+</span></li>
+              <li>Dưỡng giữ màu <span>250k+</span></li>
+            </ul>
+            <a href="#booking" class="btn btn-primary btn-sm">Đặt dịch vụ <span aria-hidden="true">→</span></a>
+          </div>
+
+          <div class="price-card reveal">
+            <h3>Uốn &amp; phục hồi</h3>
+            <p class="price-from">từ <strong>750.000đ</strong></p>
+            <ul class="price-list">
+              <li>Uốn tạo kiểu <span>750k+</span></li>
+              <li>Phục hồi chuyên sâu <span>350k+</span></li>
+              <li>Hấp dưỡng cao cấp <span>400k+</span></li>
+            </ul>
+            <a href="#booking" class="link-arrow">Đặt dịch vụ <span aria-hidden="true">→</span></a>
+          </div>
+        </div>
+        <p class="fineprint center">Đơn vị nghìn đồng (k). Bảng giá mang tính tham khảo, cập nhật tại salon.</p>
+      </div>
+    </section>
+
+    <!-- ================= TESTIMONIALS ================= -->
+    <section class="section section-alt" id="testimonials">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">KHÁCH HÀNG NÓI GÌ</p>
+          <h2 class="section-title">Được tin yêu bởi những mái tóc thật.</h2>
+        </div>
+        <div class="testi-grid">
+          <blockquote class="testi-card reveal">
+            <div class="stars">★★★★★</div>
+            <p>“Lần đầu mình được tư vấn kỹ đến vậy. Kiểu tóc hợp mặt và cực kỳ dễ chăm mỗi sáng.”</p>
+            <footer><span class="testi-avatar">M</span> <cite>Minh Anh · Cắt &amp; tạo kiểu</cite></footer>
+          </blockquote>
+          <blockquote class="testi-card reveal">
+            <div class="stars">★★★★★</div>
+            <p>“Màu nhuộm lên chuẩn như mong muốn, stylist còn dặn dò cách giữ màu rất tận tình.”</p>
+            <footer><span class="testi-avatar">T</span> <cite>Thu Hà · Nhuộm thời trang</cite></footer>
+          </blockquote>
+          <blockquote class="testi-card reveal">
+            <div class="stars">★★★★★</div>
+            <p>“Không gian yên tĩnh, thư giãn thật sự. Tóc uốn xong bồng bềnh mà vẫn mềm.”</p>
+            <footer><span class="testi-avatar">L</span> <cite>Lan Chi · Uốn &amp; phục hồi</cite></footer>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= TEAM ================= -->
+    <section class="section" id="team">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">ĐỘI NGŨ STYLIST</p>
+          <h2 class="section-title">Những đôi tay tạo nên vẻ đẹp của bạn.</h2>
+        </div>
+        <div class="team-grid">
+          <figure class="team-card reveal">
+            <div class="team-media"><img src="assets/img0.jpeg" alt="Stylist Moon" /></div>
+            <figcaption>
+              <h3>Ngọc Moon</h3>
+              <p class="muted">Founder · Color Specialist</p>
+            </figcaption>
+          </figure>
+          <figure class="team-card reveal">
+            <div class="team-media"><img src="assets/img1.jpeg" alt="Stylist Moon" /></div>
+            <figcaption>
+              <h3>Hải Yến</h3>
+              <p class="muted">Senior Stylist · Cắt &amp; tạo kiểu</p>
+            </figcaption>
+          </figure>
+          <figure class="team-card reveal">
+            <div class="team-media"><img src="assets/img2.jpeg" alt="Stylist Moon" /></div>
+            <figcaption>
+              <h3>Bảo Trân</h3>
+              <p class="muted">Stylist · Uốn &amp; phục hồi</p>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= BOOKING ================= -->
+    <section class="section section-alt" id="booking">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">HẸN BẠN TẠI MOONHAIR</p>
+          <h2 class="section-title">Dành một buổi hẹn cho mình.</h2>
+          <p class="muted">Chia sẻ mong muốn của bạn. MoonHair sẽ liên hệ xác nhận lịch phù hợp.</p>
+        </div>
+
+        <div class="steps reveal">
           <div class="step"><span class="step-num">01</span> Gửi yêu cầu</div>
+          <div class="step-line"></div>
           <div class="step"><span class="step-num">02</span> Salon xác nhận</div>
+          <div class="step-line"></div>
           <div class="step"><span class="step-num">03</span> Hẹn gặp bạn tại Moon</div>
         </div>
 
         <div class="booking-layout">
           <!-- Form -->
-          <form class="booking-form" novalidate>
+          <form class="booking-form reveal" id="bookingForm" novalidate>
             <h3 class="form-title">Thông tin buổi hẹn</h3>
             <p class="muted small">Các mục có dấu * là bắt buộc.</p>
 
@@ -199,7 +444,7 @@
             <div class="field">
               <label for="service">Dịch vụ quan tâm *</label>
               <select id="service" name="service" required>
-                <option>Cần tư vấn lựa chọn</option>
+                <option value="">Cần tư vấn lựa chọn</option>
                 <option>Cắt &amp; tạo kiểu</option>
                 <option>Nhuộm thời trang</option>
                 <option>Uốn &amp; phục hồi</option>
@@ -214,7 +459,7 @@
               <div class="field">
                 <label for="time">Khoảng giờ mong muốn *</label>
                 <select id="time" name="time" required>
-                  <option>Chọn khoảng giờ</option>
+                  <option value="">Chọn khoảng giờ</option>
                   <option>Sáng (09:00 – 12:00)</option>
                   <option>Chiều (12:00 – 17:00)</option>
                   <option>Tối (17:00 – 20:00)</option>
@@ -234,11 +479,12 @@
             </label>
 
             <button type="submit" class="btn btn-primary btn-block">Gửi yêu cầu đặt lịch <span aria-hidden="true">→</span></button>
+            <p class="form-message" id="formMessage" hidden></p>
             <p class="fineprint">Lịch hẹn chỉ được xác nhận sau khi salon liên hệ với bạn.</p>
           </form>
 
           <!-- Aside -->
-          <aside class="booking-aside">
+          <aside class="booking-aside reveal">
             <div class="aside-media"><img src="assets/img3.jpeg" alt="Không gian salon MoonHair" /></div>
             <div class="aside-card">
               <h3>Một buổi hẹn thật thư thái.</h3>
@@ -252,19 +498,56 @@
                 <li><span>03</span> Ghi lại điều bạn muốn thay đổi</li>
               </ul>
             </div>
-            <div class="aside-card">
-              <h4>Cần thay đổi lịch hẹn?</h4>
-              <p class="muted">Trao đổi với salon khi nhận cuộc gọi xác nhận.</p>
+            <div class="aside-card contact-card">
+              <h4>Thông tin liên hệ</h4>
+              <p class="contact-line">☏ <a href="tel:+84900000000">0900 000 000</a></p>
+              <p class="contact-line">✉ <a href="mailto:hello@moonhair.vn">hello@moonhair.vn</a></p>
+              <p class="contact-line">⌖ Sẽ cập nhật địa chỉ salon</p>
+              <p class="contact-line">◷ T2–CN · 09:00 – 20:00</p>
             </div>
           </aside>
         </div>
+      </div>
+    </section>
 
-        <div class="rule"></div>
-        <div class="closing">
-          <h2 class="section-title">Bạn có thể đổi ý. Moon luôn lắng nghe.</h2>
-          <p class="muted">Nếu chưa chắc về dịch vụ, hãy chọn “Cần tư vấn lựa chọn”.</p>
-          <p class="muted">Thông tin liên hệ được dùng để hỗ trợ yêu cầu đặt lịch của bạn.</p>
+    <!-- ================= FAQ ================= -->
+    <section class="section" id="faq">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">CÂU HỎI THƯỜNG GẶP</p>
+          <h2 class="section-title">Điều bạn có thể đang thắc mắc.</h2>
         </div>
+        <div class="faq-list reveal">
+          <details class="faq-item">
+            <summary>Có cần chọn dịch vụ trước khi đặt lịch không?</summary>
+            <p>Không bắt buộc. Bạn có thể chọn “Cần tư vấn lựa chọn” khi đặt lịch để salon hỗ trợ tìm dịch vụ phù hợp nhất với bạn.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Chi phí được tính như thế nào?</summary>
+            <p>Chi phí phụ thuộc vào độ dài, nền tóc và dịch vụ bạn lựa chọn. Mức giá cuối cùng luôn được xác nhận rõ ràng với bạn sau buổi tư vấn.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Tôi có thể đổi hoặc hủy lịch hẹn không?</summary>
+            <p>Bạn hoàn toàn có thể đổi ý. Hãy trao đổi với salon khi nhận cuộc gọi xác nhận để chúng tôi sắp xếp lại thời gian phù hợp.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Lần đầu đến MoonHair nên chuẩn bị gì?</summary>
+            <p>Bạn có thể lưu sẵn vài ảnh kiểu tóc yêu thích, ghi lại lịch sử làm tóc gần đây và điều bạn muốn thay đổi. Như vậy buổi tư vấn sẽ nhanh và đúng ý hơn.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Kết quả có giống hệt ảnh mẫu không?</summary>
+            <p>Kết quả thực tế tùy thuộc chất tóc và nền tóc của mỗi người. Stylist sẽ tư vấn phiên bản phù hợp và dễ chăm sóc nhất cho bạn.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= CLOSING CTA ================= -->
+    <section class="cta-band">
+      <div class="container cta-inner reveal">
+        <h2 class="cta-title">Bạn có thể đổi ý. Moon luôn lắng nghe.</h2>
+        <p>Sẵn sàng cho một khoảng dừng dành riêng cho mình?</p>
+        <a href="#booking" class="btn btn-light">Đặt lịch ngay <span aria-hidden="true">→</span></a>
       </div>
     </section>
   </main>
@@ -275,23 +558,37 @@
       <div class="footer-brand">
         <p class="logo footer-logo">moonhair</p>
         <p class="footer-tagline">Một khoảng dừng. Một vẻ đẹp riêng.</p>
+        <div class="footer-social">
+          <a href="#" aria-label="Facebook">Facebook <span aria-hidden="true">↗</span></a>
+          <a href="#" aria-label="Instagram">Instagram <span aria-hidden="true">↗</span></a>
+        </div>
       </div>
       <div class="footer-col">
         <p class="footer-heading">KHÁM PHÁ</p>
+        <a href="#about">Về MoonHair</a>
         <a href="#services">Dịch vụ</a>
         <a href="#inspiration">Cảm hứng tóc</a>
+        <a href="#pricing">Bảng giá</a>
         <a href="#booking">Đặt lịch hẹn</a>
       </div>
       <div class="footer-col">
-        <p class="footer-heading">KẾT NỐI VỚI MOON</p>
-        <a href="#">Facebook <span aria-hidden="true">↗</span></a>
-        <a href="#">Instagram <span aria-hidden="true">↗</span></a>
-        <span class="muted">Thông tin salon sẽ cập nhật</span>
+        <p class="footer-heading">GIỜ MỞ CỬA</p>
+        <span class="muted">Thứ 2 – Chủ nhật</span>
+        <span class="muted">09:00 – 20:00</span>
+        <p class="footer-heading footer-heading-mt">LIÊN HỆ</p>
+        <a href="tel:+84900000000">0900 000 000</a>
+        <a href="mailto:hello@moonhair.vn">hello@moonhair.vn</a>
       </div>
     </div>
     <div class="container footer-legal">
       <span>MOONHAIR&nbsp;&nbsp;/&nbsp;&nbsp;WOMEN’S HAIR SALON</span>
+      <span>© <span id="year"></span> MoonHair. All rights reserved.</span>
     </div>
   </footer>
+
+  <!-- Back to top -->
+  <button class="to-top" id="toTop" aria-label="Lên đầu trang">↑</button>
+
+  <script src="script.js"></script>
 </body>
 </html>
