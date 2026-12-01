@@ -1,0 +1,737 @@
+[
+  {
+    "url": "https://masterisevietnam.com/wp-content/plugins/contact-form-7/includes/css/styles.css?ver=6.1.6",
+    "local": "assets/css/styles-a8b60657.css",
+    "type": "stylesheet"
+  },
+  {
+    "url": "https://masterisevietnam.com/wp-content/themes/generatepress/assets/css/components/widget-areas.min.css?ver=3.6.1",
+    "local": "assets/css/widget-areas_min-f24d0ed8.css",
+    "type": "stylesheet"
+  },
+  {
+    "url": "https://masterisevietnam.com/wp-content/themes/generatepress/assets/css/main.min.css?ver=3.6.1",
+    "local": "assets/css/main_min-5fccf0d6.css",
+    "type": "stylesheet"
+  },
+  {
+    "url": "https://masterisevietnam.com/wp-content/uploads/pum/pum-site-styles.css?generated=1784191381&ver=1.23.0",
+    "local": "assets/css/pum-site-styles-20d18769.css",
+    "type": "stylesheet"
+  },
+  {
+    "url": "https://masterisevietnam.com/wp-content/themes/generatepress_child/style.css?ver=1620377159",
+    "local": "assets/css/style-b3c1c842.css",
+    "type": "stylesheet"
+  },
+  {
+    "url": "https://masterisevietnam.com/wp-content/plugins/thrive-visual-editor/editor/css/thrive_flat.css?ver=10.4.2",
+    "local": "assets/css/thrive_flat-fd204e76.css",
+    "type": "stylesheet"
+  },
+  {
+    "url": "https://masterisevietnam.com/wp-content/uploads/generateblocks/style-global.css?ver=1784342458",
+    "local": "assets/css/style-global-2e49ae32.css",
+    "type": "stylesheet"
+  },
+  {
+    "url": "https://masterisevietnam.com/wp-content/plugins/generateblocks-pro/dist/classic-menu-style.css?ver=2.5.0",
+    "local": "assets/css/classic-menu-style-01a5199e.css",
+    "type": "stylesheet"
+  },
+  {
+    "url": "https://masterisevietnam.com/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.4.1",
+    "local": "assets/js/jquery-migrate_min-96ef8801.js",
+    "type": "script"
+  },
+  {
+    "url": "https://masterisevietnam.com/wp-includes/js/dist/hooks.min.js?ver=f0f188028580e8dc1255",
+    "local": "assets/js/hooks_min-28ce6c06.js",
+    "type": "script"
+  },
+  {
+    "url": "https://masterisevietnam.com/wp-includes/js/dist/i18n.min.js?ver=1dfe7db3940c23ea9216",
+    "local": "assets/js/i18n_min-aa57bf5e.js",
+    "type": "script"
+  },
+  {
+    "url": "https://masterisevietnam.com/wp-includes/js/jquery/jquery.min.js?ver=3.7.1",
+    "local": "assets/js/jquery_min-56008c03.js",
+    "type": "script"
+  },
+  {
+    "url": "https://masterisevietnam.com/wp-includes/js/jquery/ui/core.min.js?ver=1.14.2",
+    "local": "assets/js/core_min-bf34dd92.js",
+    "type": "script"
+  },
+  {
+    "url": "https://masterisevietnam.com/wp-includes/js/jquery/ui/menu.min.js?ver=1.14.2",
+    "local": "assets/js/menu_min-dababb7b.js",
+    "type": "script"
+  },
+  {
+    "url": "https://masterisevietnam.com/wp-includes/js/dist/dom-ready.min.js?ver=3fe927cab37bf38d6a23",
+    "local": "assets/js/dom-ready_min-6280aa2d.js",
+    "type": "script"
+  },
+  {
+    "url": "https://masterisevietnam.com/wp-includes/js/jquery/ui/autocomplete.min.js?ver=1.14.2",
+    "local": "assets/js/autocomplete_min-206741f7.js",
+    "type": "script"
+  },
+  {
+    "url": "https://masterisevietnam.com/wp-includes/js/dist/a11y.min.js?ver=31c6cec5a4ff7aff483d",
+    "local": "assets/js/a11y_min-4a74e6a3.js",
+    "type": "script"
+  },
+  {
+    "url": "https://masterisevietnam.com/wp-includes/js/imagesloaded.min.js?ver=5.0.0",
+    "local": "assets/js/imagesloaded_min-efe80df5.js",
+    "type": "script"
+  },
+  {
+    "url": "https://masterisevietnam.com/wp-includes/js/jquery/jquery.masonry.min.js?ver=3.1.2b",
+    "local": "assets/js/jquery_masonry_min-55c1db5e.js",
+    "type": "script"
+  },
+  {
+    "url": "https://masterisevietnam.com/wp-includes/js/masonry.min.js?ver=4.2.2",
+    "local": "assets/js/masonry_min-1fad3a62.js",
+    "type": "script"
+  },
+  {
+    "url": "https://masterisevietnam.com/wp-content/uploads/2026/07/lumiere-ocean-crest-logo.webp",
+    "local": "assets/images/lumiere-ocean-crest-logo-987f33ed.webp",
+    "type": "image"
+  },
+  {
+    "url": "https://fonts.googleapis.com/css?family=Montserrat:100,100italic,200,200italic,300,300italic,regular,italic,500,500italic,600,600italic,700,700italic,800,800italic,900,900italic",
+    "local": "assets/css/css-ca0ba8f1.css",
+    "type": "stylesheet"
+  },
+  {
+    "url": "https://fonts.googleapis.com/css?family=Heebo:400,500&subset=latin",
+    "local": "assets/css/css-3cf9dceb.css",
+    "type": "stylesheet"
+  },
+  {
+    "url": "https://masterisevietnam.com/wp-content/plugins/thrive-visual-editor/editor/js/dist/modules/general.min.js?ver=10.4.2",
+    "local": "assets/js/general_min-6ddee826.js",
+    "type": "script"
+  },
+  {
+    "url": "https://masterisevietnam.com/wp-includes/js/plupload/moxie.min.js?ver=1.3.5.1",
+    "local": "assets/js/moxie_min-c3ca07f8.js",
+    "type": "script"
+  },
+  {
+    "url": "https://fonts.googleapis.com/css?family=Playfair+Display:400,700,500&subset=latin",
+    "local": "assets/css/css-48f2b2a3.css",
+    "type": "stylesheet"
+  },
+  {
+    "url": "https://fonts.googleapis.com/css?family=Montserrat:100",
+    "local": "assets/css/css-2fd3c826.css",
+    "type": "stylesheet"
+  },
+  {
+    "url": "https://fonts.googleapis.com/css2?family=Arvo&family=Lato:wght@400;700&family=Roboto:wght@400;500;700&display=swap",
+    "local": "assets/css/css2-907f3aee.css",
+    "type": "stylesheet"
+  },
+  {
+    "url": "https://masterisevietnam.com/wp-content/uploads/2026/07/hanoi-seasons-garden-logo.png",
+    "local": "assets/images/hanoi-seasons-garden-logo-1ae4ba4b.png",
+    "type": "image"
+  },
+  {
+    "url": "https://mikland.com.vn/wp-content/uploads/2026/06/icon-hotline.png",
+    "local": "assets/images/icon-hotline-9d3f9c3c.png",
+    "type": "image"
+  },
+  {
+    "url": "https://masterisevietnam.com/wp-content/plugins/contact-form-7/includes/swv/js/index.js?ver=6.1.6",
+    "local": "assets/js/index-45c862cd.js",
+    "type": "script"
+  },
+  {
+    "url": "https://masterisevietnam.com/wp-content/plugins/thrive-visual-editor/editor/js/dist/modules/carousel.min.js?v=10.4.2&ver=10.4.2",
+    "local": "assets/js/carousel_min-51bc5cec.js",
+    "type": "script"
+  },
+  {
+    "url": "https://masterisevietnam.com/wp-content/plugins/thrive-visual-editor/editor/js/dist/modules/acf-dynamic-elements.min.js?v=10.4.2&ver=10.4.2",
+    "local": "assets/js/acf-dynamic-elements_min-22b8ee1b.js",
+    "type": "script"
+  },
+  {
+    "url": "https://masterisevietnam.com/wp-content/plugins/thrive-visual-editor/editor/js/dist/modules/audio.min.js?v=10.4.2&ver=10.4.2",
+    "local": "assets/js/audio_min-d1d681c7.js",
+    "type": "script"
+  },
+  {
+    "url": "https://masterisevietnam.com/wp-content/plugins/thrive-visual-editor/editor/js/dist/modules/content-reveal.min.js?v=10.4.2&ver=10.4.2",
+    "local": "assets/js/content-reveal_min-00685ac7.js",
+    "type": "script"
+  },
+  {
+    "url": "https://masterisevietnam.com/wp-content/plugins/contact-form-7/includes/js/index.js?ver=6.1.6",
+    "local": "assets/js/index-54c52eed.js",
+    "type": "script"
+  },
+  {
+    "url": "https://masterisevietnam.com/wp-content/plugins/thrive-visual-editor/editor/js/dist/modules/contact-form-compat.min.js?v=10.4.2&ver=10.4.2",
+    "local": "assets/js/contact-form-compat_min-e0b89f35.js",
+    "type": "script"
+  },
+  {
+    "url": "https://masterisevietnam.com/wp-content/plugins/thrive-visual-editor/editor/js/dist/carousel-libs.min.js?ver=10.4.2",
+    "local": "assets/js/carousel-libs_min-99992b0c.js",
+    "type": "script"
+  },
+  {
+    "url": "https://masterisevietnam.com/wp-content/plugins/thrive-visual-editor/editor/js/dist/modules/countdown.min.js?v=10.4.2&ver=10.4.2",
+    "local": "assets/js/countdown_min-42f56a2a.js",
+    "type": "script"
+  },
+  {
+    "url": "https://masterisevietnam.com/wp-content/plugins/thrive-visual-editor/editor/js/dist/modules/conditional-display.min.js?v=10.4.2&ver=10.4.2",
+    "local": "assets/js/conditional-display_min-51082f54.js",
+    "type": "script"
+  },
+  {
+    "url": "https://masterisevietnam.com/wp-content/plugins/akismet/_inc/akismet-frontend.js?ver=1779526350",
+    "local": "assets/js/akismet-frontend-30fcbd45.js",
+    "type": "script"
+  },
+  {
+    "url": "https://masterisevietnam.com/wp-content/plugins/thrive-visual-editor/editor/js/dist/modules/search-form.min.js?v=10.4.2&ver=10.4.2",
+    "local": "assets/js/search-form_min-476a7792.js",
+    "type": "script"
+  },
+  {
+    "url": "https://masterisevietnam.com/wp-content/plugins/thrive-visual-editor/editor/js/dist/modules/dropdown.min.js?v=10.4.2&ver=10.4.2",
+    "local": "assets/js/dropdown_min-310b7480.js",
+    "type": "script"
+  },
+  {
+    "url": "https://masterisevietnam.com/wp-content/plugins/thrive-visual-editor/editor/js/dist/modules/pricing-table.min.js?v=10.4.2&ver=10.4.2",
+    "local": "assets/js/pricing-table_min-a0b89546.js",
+    "type": "script"
+  },
+  {
+    "url": "https://masterisevietnam.com/wp-content/plugins/thrive-visual-editor/editor/js/dist/modules/progress-bar.min.js?v=10.4.2&ver=10.4.2",
+    "local": "assets/js/progress-bar_min-5835c4d1.js",
+    "type": "script"
+  },
+  {
+    "url": "https://masterisevietnam.com/wp-content/plugins/thrive-visual-editor/editor/js/dist/modules/country.min.js?v=10.4.2&ver=10.4.2",
+    "local": "assets/js/country_min-575cb3cf.js",
+    "type": "script"
+  },
+  {
+    "url": "https://apis.google.com/js/api.js?ver=10.4.2",
+    "local": "assets/js/api-2fda47ca.js",
+    "type": "script"
+  },
+  {
+    "url": "https://www.google.com/recaptcha/api.js?render=6LeWkrYdAAAAANviq3K6yQ9R5sulQV6i91Xwkq5E&ver=3.0",
+    "local": "assets/js/api-9b5fbbf7.js",
+    "type": "script"
+  },
+  {
+    "url": "https://masterisevietnam.com/wp-content/plugins/thrive-visual-editor/editor/js/dist/modules/state.min.js?v=10.4.2&ver=10.4.2",
+    "local": "assets/js/state_min-d16b71d6.js",
+    "type": "script"
+  },
+  {
+    "url": "https://masterisevietnam.com/wp-content/plugins/thrive-visual-editor/editor/js/dist/date-picker.min.js?ver=10.4.2",
+    "local": "assets/js/date-picker_min-5627d59c.js",
+    "type": "script"
+  },
+  {
+    "url": "https://masterisevietnam.com/wp-content/plugins/thrive-visual-editor/editor/js/dist/modules/divider.min.js?v=10.4.2&ver=10.4.2",
+    "local": "assets/js/divider_min-0275a8d3.js",
+    "type": "script"
+  },
+  {
+    "url": "https://masterisevietnam.com/wp-content/plugins/thrive-visual-editor/editor/js/dist/modules/datepicker.min.js?v=10.4.2&ver=10.4.2",
+    "local": "assets/js/datepicker_min-7a3b4796.js",
+    "type": "script"
+  },
+  {
+    "url": "https://masterisevietnam.com/wp-includes/js/plupload/plupload.min.js?ver=2.1.9",
+    "local": "assets/js/plupload_min-22fbfc2b.js",
+    "type": "script"
+  },
+  {
+    "url": "https://masterisevietnam.com/wp-content/plugins/thrive-visual-editor/editor/js/dist/modules/file-upload.min.js?v=10.4.2&ver=10.4.2",
+    "local": "assets/js/file-upload_min-86110184.js",
+    "type": "script"
+  },
+  {
+    "url": "https://masterisevietnam.com/wp-content/plugins/thrive-visual-editor/editor/js/dist/modules/avatar-picker.min.js?v=10.4.2&ver=10.4.2",
+    "local": "assets/js/avatar-picker_min-699428ad.js",
+    "type": "script"
+  },
+  {
+    "url": "https://masterisevietnam.com/wp-content/plugins/thrive-visual-editor/editor/js/dist/modules/fill-counter.min.js?v=10.4.2&ver=10.4.2",
+    "local": "assets/js/fill-counter_min-24207162.js",
+    "type": "script"
+  },
+  {
+    "url": "https://masterisevietnam.com/wp-content/plugins/thrive-visual-editor/editor/js/dist/modules/number-counter.min.js?v=10.4.2&ver=10.4.2",
+    "local": "assets/js/number-counter_min-9260bfa0.js",
+    "type": "script"
+  },
+  {
+    "url": "https://masterisevietnam.com/wp-content/plugins/thrive-visual-editor/editor/js/dist/image-gallery-libs.min.js?ver=10.4.2",
+    "local": "assets/js/image-gallery-libs_min-81a43045.js",
+    "type": "script"
+  },
+  {
+    "url": "https://masterisevietnam.com/wp-content/plugins/thrive-visual-editor/editor/js/dist/modules/image-gallery.min.js?v=10.4.2&ver=10.4.2",
+    "local": "assets/js/image-gallery_min-9f8432cb.js",
+    "type": "script"
+  },
+  {
+    "url": "https://masterisevietnam.com/wp-content/plugins/thrive-visual-editor/editor/js/dist/modules/lead-generation.min.js?v=10.4.2&ver=10.4.2",
+    "local": "assets/js/lead-generation_min-be9f1ca4.js",
+    "type": "script"
+  },
+  {
+    "url": "https://masterisevietnam.com/wp-content/plugins/thrive-visual-editor/editor/js/dist/modules/number-counter-compat.min.js?v=10.4.2&ver=10.4.2",
+    "local": "assets/js/number-counter-compat_min-2e9e4abe.js",
+    "type": "script"
+  },
+  {
+    "url": "https://masterisevietnam.com/wp-content/plugins/thrive-visual-editor/editor/js/dist/modules/post-grid-compat.min.js?v=10.4.2&ver=10.4.2",
+    "local": "assets/js/post-grid-compat_min-1faf1a71.js",
+    "type": "script"
+  },
+  {
+    "url": "https://masterisevietnam.com/wp-content/plugins/thrive-visual-editor/editor/js/dist/modules/pagination.min.js?v=10.4.2&ver=10.4.2",
+    "local": "assets/js/pagination_min-adfd7a5b.js",
+    "type": "script"
+  },
+  {
+    "url": "https://masterisevietnam.com/wp-content/plugins/thrive-visual-editor/editor/js/dist/modules/menu.min.js?v=10.4.2&ver=10.4.2",
+    "local": "assets/js/menu_min-f0e2b867.js",
+    "type": "script"
+  },
+  {
+    "url": "https://masterisevietnam.com/wp-content/plugins/thrive-visual-editor/editor/js/dist/modules/login.min.js?v=10.4.2&ver=10.4.2",
+    "local": "assets/js/login_min-0229da82.js",
+    "type": "script"
+  },
+  {
+    "url": "https://masterisevietnam.com/wp-content/plugins/thrive-visual-editor/editor/js/dist/modules/post-list.min.js?v=10.4.2&ver=10.4.2",
+    "local": "assets/js/post-list_min-783c74e8.js",
+    "type": "script"
+  },
+  {
+    "url": "https://masterisevietnam.com/wp-content/plugins/thrive-visual-editor/editor/js/dist/modules/post-list-filter.min.js?v=10.4.2&ver=10.4.2",
+    "local": "assets/js/post-list-filter_min-3075a8f5.js",
+    "type": "script"
+  },
+  {
+    "url": "https://masterisevietnam.com/wp-content/plugins/thrive-visual-editor/editor/js/dist/modules/social-share.min.js?v=10.4.2&ver=10.4.2",
+    "local": "assets/js/social-share_min-535bbf81.js",
+    "type": "script"
+  },
+  {
+    "url": "https://masterisevietnam.com/wp-content/plugins/thrive-visual-editor/editor/js/dist/modules/table.min.js?v=10.4.2&ver=10.4.2",
+    "local": "assets/js/table_min-c3a18e1f.js",
+    "type": "script"
+  },
+  {
+    "url": "https://masterisevietnam.com/wp-content/plugins/thrive-visual-editor/editor/js/dist/modules/timer.min.js?v=10.4.2&ver=10.4.2",
+    "local": "assets/js/timer_min-422d9946.js",
+    "type": "script"
+  },
+  {
+    "url": "https://masterisevietnam.com/wp-content/plugins/thrive-visual-editor/editor/js/dist/modules/tabs.min.js?v=10.4.2&ver=10.4.2",
+    "local": "assets/js/tabs_min-3044ed2b.js",
+    "type": "script"
+  },
+  {
+    "url": "https://masterisevietnam.com/wp-content/plugins/thrive-visual-editor/editor/js/dist/modules/toc.min.js?v=10.4.2&ver=10.4.2",
+    "local": "assets/js/toc_min-ff086d54.js",
+    "type": "script"
+  },
+  {
+    "url": "https://masterisevietnam.com/wp-content/plugins/thrive-visual-editor/editor/js/dist/modules/toggle.min.js?v=10.4.2&ver=10.4.2",
+    "local": "assets/js/toggle_min-a50f0835.js",
+    "type": "script"
+  },
+  {
+    "url": "https://masterisevietnam.com/wp-content/plugins/thrive-visual-editor/editor/js/dist/modules/twitter.min.js?v=10.4.2&ver=10.4.2",
+    "local": "assets/js/twitter_min-ddc47b36.js",
+    "type": "script"
+  },
+  {
+    "url": "https://masterisevietnam.com/wp-content/plugins/thrive-visual-editor/editor/js/dist/modules/user-profile.min.js?v=10.4.2&ver=10.4.2",
+    "local": "assets/js/user-profile_min-8d3e3192.js",
+    "type": "script"
+  },
+  {
+    "url": "https://masterisevietnam.com/wp-content/plugins/thrive-visual-editor/editor/js/dist/modules/facebook-api.min.js?v=10.4.2&ver=10.4.2",
+    "local": "assets/js/facebook-api_min-17fccf20.js",
+    "type": "script"
+  },
+  {
+    "url": "https://masterisevietnam.com/wp-content/plugins/thrive-visual-editor/editor/js/dist/modules/google-api.min.js?v=10.4.2&ver=10.4.2",
+    "local": "assets/js/google-api_min-67ab17b9.js",
+    "type": "script"
+  },
+  {
+    "url": "https://masterisevietnam.com/wp-content/plugins/thrive-visual-editor/editor/js/dist/modules/modal.min.js?v=10.4.2&ver=10.4.2",
+    "local": "assets/js/modal_min-e4ee23b3.js",
+    "type": "script"
+  },
+  {
+    "url": "https://masterisevietnam.com/wp-content/plugins/thrive-visual-editor/editor/js/dist/modules/video.min.js?v=10.4.2&ver=10.4.2",
+    "local": "assets/js/video_min-327d615b.js",
+    "type": "script"
+  },
+  {
+    "url": "https://masterisevietnam.com/wp-content/themes/generatepress/assets/js/back-to-top.min.js?ver=3.6.1",
+    "local": "assets/js/back-to-top_min-49232bf7.js",
+    "type": "script"
+  },
+  {
+    "url": "https://masterisevietnam.com/wp-content/themes/generatepress/assets/js/menu.min.js?ver=3.6.1",
+    "local": "assets/js/menu_min-6578fdb6.js",
+    "type": "script"
+  },
+  {
+    "url": "https://masterisevietnam.com/wp-content/plugins/thrive-visual-editor/thrive-dashboard/js/dist/frontend.min.js?ver=10.4.2",
+    "local": "assets/js/frontend_min-d9f893c0.js",
+    "type": "script"
+  },
+  {
+    "url": "https://accounts.google.com/gsi/client?ver=10.4.2",
+    "local": "assets/js/client-0d7e0dfe.js",
+    "type": "script"
+  },
+  {
+    "url": "https://masterisevietnam.com/wp-content/uploads/pum/pum-site-scripts.js?defer&generated=1784191384&ver=1.23.0",
+    "local": "assets/js/pum-site-scripts-c9870a65.js",
+    "type": "script"
+  },
+  {
+    "url": "https://masterisevietnam.com/wp-content/plugins/contact-form-7/modules/recaptcha/index.js?ver=6.1.6",
+    "local": "assets/js/index-afd3aeb5.js",
+    "type": "script"
+  },
+  {
+    "url": "https://masterisevietnam.com/wp-includes/js/dist/vendor/wp-polyfill.min.js?ver=3.15.0",
+    "local": "assets/js/wp-polyfill_min-ba857752.js",
+    "type": "script"
+  },
+  {
+    "url": "https://masterisevietnam.com/wp-content/plugins/generateblocks-pro/dist/classic-menu.js?ver=2.5.0",
+    "local": "assets/js/classic-menu-c60d8ede.js",
+    "type": "script"
+  },
+  {
+    "url": "https://masterisevietnam.com/wp-content/uploads/2026/07/SVN-IvyMode-Regular.ttf",
+    "local": "assets/fonts/SVN-IvyMode-Regular-b51b30ef.ttf",
+    "type": "font"
+  },
+  {
+    "url": "https://masterisevietnam.com/wp-content/uploads/2021/05/bg-img1.png",
+    "local": "assets/images/bg-img1-23f4dfbb.png",
+    "type": "image"
+  },
+  {
+    "url": "https://masterisevietnam.com/wp-content/uploads/2026/07/PlayfairDisplay-Regular.ttf",
+    "local": "assets/fonts/PlayfairDisplay-Regular-ab4f8ced.ttf",
+    "type": "font"
+  },
+  {
+    "url": "https://www.googletagmanager.com/gtag/js?id=G-EP28QGT55S",
+    "local": "assets/js/js-16a9346b.js",
+    "type": "script"
+  },
+  {
+    "url": "https://www.googletagmanager.com/gtm.js?id=GTM-PGDLRK3",
+    "local": "assets/js/gtm-a0231afa.js",
+    "type": "script"
+  },
+  {
+    "url": "https://fonts.gstatic.com/s/montserrat/v31/JTUSjIg1_i6t8kCHKm459WZhyzbi.woff2",
+    "local": "assets/fonts/JTUSjIg1_i6t8kCHKm459WZhyzbi-1f0b86b9.woff2",
+    "type": "font"
+  },
+  {
+    "url": "https://fonts.gstatic.com/s/playfairdisplay/v40/nuFiD-vYSZviVYUb_rj3ij__anPXDTPYgFE_.woff2",
+    "local": "assets/fonts/nuFiD-vYSZviVYUb_rj3ij__anPXDTPYgFE_-2ac5e2f2.woff2",
+    "type": "font"
+  },
+  {
+    "url": "https://fonts.gstatic.com/s/playfairdisplay/v40/nuFiD-vYSZviVYUb_rj3ij__anPXDTLYgFE_.woff2",
+    "local": "assets/fonts/nuFiD-vYSZviVYUb_rj3ij__anPXDTLYgFE_-4136269b.woff2",
+    "type": "font"
+  },
+  {
+    "url": "https://fonts.gstatic.com/s/montserrat/v31/JTUQjIg1_i6t8kCHKm459WxRxi7mw9c.woff2",
+    "local": "assets/fonts/JTUQjIg1_i6t8kCHKm459WxRxi7mw9c-3f93f1c1.woff2",
+    "type": "font"
+  },
+  {
+    "url": "https://fonts.gstatic.com/s/playfairdisplay/v40/nuFiD-vYSZviVYUb_rj3ij__anPXDTzYgA.woff2",
+    "local": "assets/fonts/nuFiD-vYSZviVYUb_rj3ij__anPXDTzYgA-48d1e9cd.woff2",
+    "type": "font"
+  },
+  {
+    "url": "https://fonts.gstatic.com/s/montserrat/v31/JTUQjIg1_i6t8kCHKm459WxRyS7m.woff2",
+    "local": "assets/fonts/JTUQjIg1_i6t8kCHKm459WxRyS7m-99842df2.woff2",
+    "type": "font"
+  },
+  {
+    "url": "https://fonts.gstatic.com/s/montserrat/v31/JTUSjIg1_i6t8kCHKm459Wlhyw.woff2",
+    "local": "assets/fonts/JTUSjIg1_i6t8kCHKm459Wlhyw-e56e84e5.woff2",
+    "type": "font"
+  },
+  {
+    "url": "https://fonts.gstatic.com/s/montserrat/v31/JTUSjIg1_i6t8kCHKm459Wdhyzbi.woff2",
+    "local": "assets/fonts/JTUSjIg1_i6t8kCHKm459Wdhyzbi-ccd96bf8.woff2",
+    "type": "font"
+  },
+  {
+    "url": "https://masterisevietnam.com/wp-content/uploads/2026/07/phoi-canh-2-toa-lumiere-ocean-crest-768x939.webp",
+    "local": "assets/images/phoi-canh-2-toa-lumiere-ocean-crest-768x939-6bacd46f.webp",
+    "type": "image"
+  },
+  {
+    "url": "https://masterisevietnam.com/wp-content/uploads/2026/07/Vi-tri-du-an-Lumiere-Ocean-Crest.jpg",
+    "local": "assets/images/Vi-tri-du-an-Lumiere-Ocean-Crest-e062259c.jpg",
+    "type": "image"
+  },
+  {
+    "url": "https://masterisevietnam.com/wp-content/uploads/2026/07/bg-moi-1.webp",
+    "local": "assets/images/bg-moi-1-cea6ba95.webp",
+    "type": "image"
+  },
+  {
+    "url": "https://connect.facebook.net/en_US/sdk.js",
+    "local": "assets/js/sdk-7a0b4e78.js",
+    "type": "script"
+  },
+  {
+    "url": "https://www.gstatic.com/recaptcha/releases/DqDoLJqJmjhqr0vRwNZ2MCHA/recaptcha__en.js",
+    "local": "assets/js/recaptcha__en-354c1e38.js",
+    "type": "script"
+  },
+  {
+    "url": "https://masterisevietnam.com/wp-content/uploads/2026/07/phoi-canh-du-an-lumiere-ocean-crest-1536x734.jpeg",
+    "local": "assets/images/phoi-canh-du-an-lumiere-ocean-crest-1536x734-9ba9bf3e.jpeg",
+    "type": "image"
+  },
+  {
+    "url": "https://masterisevietnam.com/wp-content/uploads/2026/07/top-view-lumiere-ocean-crest.jpeg",
+    "local": "assets/images/top-view-lumiere-ocean-crest-9e3a27c1.jpeg",
+    "type": "image"
+  },
+  {
+    "url": "https://masterisevietnam.com/wp-includes/js/wp-emoji-release.min.js?ver=7.1.5",
+    "local": "assets/js/wp-emoji-release_min-cf5201dd.js",
+    "type": "script"
+  },
+  {
+    "url": "https://masterisevietnam.com/wp-content/uploads/2026/07/phoi-canh-tong-the-lumiere-ocean-crest.jpg",
+    "local": "assets/images/phoi-canh-tong-the-lumiere-ocean-crest-e457524e.jpg",
+    "type": "image"
+  },
+  {
+    "url": "https://masterisevietnam.com/wp-content/uploads/2026/05/tong-the-lumiere-hanoi-seasons-garden.jpg",
+    "local": "assets/images/tong-the-lumiere-hanoi-seasons-garden-9dcb7e2c.jpg",
+    "type": "image"
+  },
+  {
+    "url": "https://connect.facebook.net/en_US/fbevents.js",
+    "local": "assets/js/fbevents-a024cb24.js",
+    "type": "script"
+  },
+  {
+    "url": "https://connect.facebook.net/en_US/bundle/sdk.js/",
+    "local": "assets/js/sdk-f6f97493.js",
+    "type": "script"
+  },
+  {
+    "url": "https://www.googletagmanager.com/gtag/destination?id=AW-482943257&cx=c&gtm=4e6bi0h2",
+    "local": "assets/js/destination-03e9da27.js",
+    "type": "script"
+  },
+  {
+    "url": "https://www.gstatic.com/recaptcha/releases/DqDoLJqJmjhqr0vRwNZ2MCHA/styles__ltr.css",
+    "local": "assets/css/styles__ltr-1f9cb0c7.css",
+    "type": "stylesheet"
+  },
+  {
+    "url": "https://connect.facebook.net/signals/config/140516686319661?v=2.9.441&r=stable&domain=masterisevietnam.com&hme=abf59d235177e3601acac6035d7c2a28fadbda4b0c64009bc203ceed9fa8bb90&ex_m=119%2C243%2C172%2C27%2C82%2C83%2C163%2C78%2C77%2C11%2C182%2C102%2C20%2C154%2C142%2C46%2C85%2C90%2C184%2C111%2C150%2C177%2C8%2C4%2C5%2C7%2C6%2C3%2C103%2C116%2C162%2C72%2C186%2C110%2C185%2C212%2C264%2C37%2C84%2C284%2C283%2C282%2C14%2C25%2C28%2C40%2C62%2C118%2C68%2C10%2C73%2C112%2C113%2C114%2C120%2C145%2C38%2C36%2C147%2C148%2C149%2C144%2C143%2C173%2C86%2C176%2C174%2C175%2C57%2C69%2C67%2C138%2C19%2C180%2C52%2C335%2C336%2C337%2C334%2C32%2C17%2C31%2C18%2C33%2C34%2C35%2C55%2C164%2C87%2C127%2C22%2C24%2C51%2C47%2C49%2C48%2C95%2C104%2C108%2C125%2C161%2C165%2C53%2C126%2C29%2C26%2C134%2C79%2C43%2C167%2C166%2C168%2C158%2C156%2C30%2C42%2C66%2C124%2C179%2C80%2C21%2C129%2C93%2C76%2C23%2C97%2C98%2C131%2C96%2C152%2C151%2C155%2C109%2C178%2C181%2C41%2C351%2C353%2C374%2C257%2C239%2C70%2C240%2C238%2C377%2C368%2C59%2C258%2C122%2C146%2C92%2C136%2C61%2C54%2C56%2C128%2C135%2C141%2C140%2C65%2C74%2C169%2C88%2C89%2C130%2C44%2C39%2C60%2C63%2C115%2C183%2C1%2C139%2C16%2C137%2C12%2C2%2C64%2C105%2C15%2C75%2C71%2C133%2C101%2C100%2C188%2C189%2C106%2C107%2C9%2C117%2C187%2C58%2C159%2C99%2C91%2C81%2C132%2C121%2C170%2C50%2C160%2C0%2C94%2C153%2C157%2C171%2C45%2C123%2C13%2C190",
+    "local": "assets/js/140516686319661-3c39f192.js",
+    "type": "script"
+  },
+  {
+    "url": "https://www.gstatic.com/recaptcha/api2/logo_48.png",
+    "local": "assets/images/logo_48-49644775.png",
+    "type": "image"
+  },
+  {
+    "url": "https://fonts.gstatic.com/s/roboto/v48/KFO7CnqEu92Fr1ME7kSn66aGLdTylUAMa3yUBA.woff2",
+    "local": "assets/fonts/KFO7CnqEu92Fr1ME7kSn66aGLdTylUAMa3yUBA-ac9f7825.woff2",
+    "type": "font"
+  },
+  {
+    "url": "https://www.google.com/recaptcha/api2/webworker.js?hl=en&v=DqDoLJqJmjhqr0vRwNZ2MCHA",
+    "local": "assets/js/webworker-6b21e4b1.js",
+    "type": "script"
+  },
+  {
+    "url": "https://googleads.g.doubleclick.net/pagead/viewthroughconversion/482943257/?random=1796140759084&cv=11&fst=1796140759084&bg=ffffff&guid=ON&async=1&gtm=45be6bi0h2v9178964647z8862976443za20gzb862976443zd862976443xeaxf1&gcd=13l3l3l3l1l1&dma=0&tag_exp=115938466~115938468~120213116~120385423~120469145~120469153~121246026~121246034&u_w=1920&u_h=1080&url=https%3A%2F%2Fmasterisevietnam.com%2Flumiere-ocean-crest%2F&rcb=17&frm=0&tiba=Lumiere%20Ocean%20Crest%20-%20Lumi%C3%A8re%20Ocean%20Park%202%20%7C%20Masterise%20Homes&hn=www.googleadservices.com&npa=0&pscdl=noapi&auid=1934378415.1796140759&uaa=x86&uab=64&uafvl=HeadlessChrome%3B159.0.8154.6%7CNot%252FA)Brand%3B8.0.0.0%7CChromium%3B159.0.8154.6&uamb=0&uam=&uap=Windows&uapv=19.0.0&uaw=0&_tu=CA&ept=9&rfmt=3&fmt=4",
+    "local": "assets/js/482943257-230c6120.js",
+    "type": "script"
+  },
+  {
+    "url": "https://www.google.com/pagead/1p-user-list/482943257/?random=1796140759084&cv=11&fst=1796137200000&bg=ffffff&guid=ON&async=1&gtm=45be6bi0h2v9178964647z8862976443za20gzb862976443zd862976443xeaxf1&gcd=13l3l3l3l1l1&dma=0&tag_exp=115938466~115938468~120213116~120385423~120469145~120469153~121246026~121246034&u_w=1920&u_h=1080&url=https%3A%2F%2Fmasterisevietnam.com%2Flumiere-ocean-crest%2F&rcb=17&frm=0&tiba=Lumiere%20Ocean%20Crest%20-%20Lumi%C3%A8re%20Ocean%20Park%202%20%7C%20Masterise%20Homes&hn=www.googleadservices.com&npa=0&pscdl=noapi&auid=1934378415.1796140759&uaa=x86&uab=64&uafvl=HeadlessChrome%3B159.0.8154.6%7CNot%252FA)Brand%3B8.0.0.0%7CChromium%3B159.0.8154.6&uamb=0&uam=&uap=Windows&uapv=19.0.0&uaw=0&_tu=CA&ept=9&rfmt=3&fmt=3&is_vtc=1&cid=CAQS6wEAogo4dZWcn23wI2tMYLpOBRK07f0E4Fc-4ElCdCYVXwuxf-Cni9dFFuq08_jc2ah-9tSIzt3umThO8HmendoqR7cPyudM85zoFSTkuOxQX78X1Ucl3rZe8qeQ06ticpDWKHHmi4tszOIq3Lv_30GAYwjuFplcK-l6PIxUp5BaHliUmVm0yFm5Jkbm_OjI6zrFye_fyfgEAV7xdnDEs2LnIcq-zjJBex0NNuxbvadGAAiLt7OdKbFAWfsAdWeOMngeUdGGKEkh3OMnFjvmFjTn5AGQK-CpT6dMtVF_PZkhhaMkmQCNVa8S6SHz&random=566548345&rmt_tld=0&ipr=y",
+    "local": "assets/images/482943257-023bc5b0",
+    "type": "image"
+  },
+  {
+    "url": "https://www.google.com.vn/pagead/1p-user-list/482943257/?random=1796140759084&cv=11&fst=1796137200000&bg=ffffff&guid=ON&async=1&gtm=45be6bi0h2v9178964647z8862976443za20gzb862976443zd862976443xeaxf1&gcd=13l3l3l3l1l1&dma=0&tag_exp=115938466~115938468~120213116~120385423~120469145~120469153~121246026~121246034&u_w=1920&u_h=1080&url=https%3A%2F%2Fmasterisevietnam.com%2Flumiere-ocean-crest%2F&rcb=17&frm=0&tiba=Lumiere%20Ocean%20Crest%20-%20Lumi%C3%A8re%20Ocean%20Park%202%20%7C%20Masterise%20Homes&hn=www.googleadservices.com&npa=0&pscdl=noapi&auid=1934378415.1796140759&uaa=x86&uab=64&uafvl=HeadlessChrome%3B159.0.8154.6%7CNot%252FA)Brand%3B8.0.0.0%7CChromium%3B159.0.8154.6&uamb=0&uam=&uap=Windows&uapv=19.0.0&uaw=0&_tu=CA&ept=9&rfmt=3&fmt=3&is_vtc=1&cid=CAQS6wEAogo4dZWcn23wI2tMYLpOBRK07f0E4Fc-4ElCdCYVXwuxf-Cni9dFFuq08_jc2ah-9tSIzt3umThO8HmendoqR7cPyudM85zoFSTkuOxQX78X1Ucl3rZe8qeQ06ticpDWKHHmi4tszOIq3Lv_30GAYwjuFplcK-l6PIxUp5BaHliUmVm0yFm5Jkbm_OjI6zrFye_fyfgEAV7xdnDEs2LnIcq-zjJBex0NNuxbvadGAAiLt7OdKbFAWfsAdWeOMngeUdGGKEkh3OMnFjvmFjTn5AGQK-CpT6dMtVF_PZkhhaMkmQCNVa8S6SHz&random=566548345&rmt_tld=1&ipr=y",
+    "local": "assets/images/482943257-5074d583",
+    "type": "image"
+  },
+  {
+    "url": "https://masterisevietnam.com/wp-content/uploads/2026/07/phoi-canh-lumiere-ocean-crest-768x721.jpg",
+    "local": "assets/images/phoi-canh-lumiere-ocean-crest-768x721-0d5c02fe.jpg",
+    "type": "image"
+  },
+  {
+    "url": "https://masterisevietnam.com/wp-content/uploads/2026/07/mat-bang-dien-hinh-the-rise-1-lumiere-ocean-crest-1536x864.jpg",
+    "local": "assets/images/mat-bang-dien-hinh-the-rise-1-lumiere-ocean-crest-1536x864-f6777e3f.jpg",
+    "type": "image"
+  },
+  {
+    "url": "https://masterisevietnam.com/wp-content/uploads/2026/07/mat-bang-dien-hinh-the-rise-2-lumiere-ocean-crest-1536x864.jpg",
+    "local": "assets/images/mat-bang-dien-hinh-the-rise-2-lumiere-ocean-crest-1536x864-15edfc03.jpg",
+    "type": "image"
+  },
+  {
+    "url": "https://masterisevietnam.com/wp-content/uploads/2026/07/mat-bang-tang-2-toa-the-rise-1-lumiere-ocean-crest-1536x1152.jpg",
+    "local": "assets/images/mat-bang-tang-2-toa-the-rise-1-lumiere-ocean-crest-1536x1152-a1695a71.jpg",
+    "type": "image"
+  },
+  {
+    "url": "https://masterisevietnam.com/wp-content/uploads/2026/07/mat-bang-tang-3-the-rise-2-lumiere-ocean-crest-1536x1060.jpg",
+    "local": "assets/images/mat-bang-tang-3-the-rise-2-lumiere-ocean-crest-1536x1060-8e00507e.jpg",
+    "type": "image"
+  },
+  {
+    "url": "https://masterisevietnam.com/wp-content/uploads/2026/07/mat-bang-can-studio-the-rise-2-lumiere-ocean-crest-768x530.jpg",
+    "local": "assets/images/mat-bang-can-studio-the-rise-2-lumiere-ocean-crest-768x530-2fe397a8.jpg",
+    "type": "image"
+  },
+  {
+    "url": "https://masterisevietnam.com/wp-content/uploads/2026/07/mat-bang-can-1-ngu-the-rise-2-lumiere-ocean-crest-768x530.jpg",
+    "local": "assets/images/mat-bang-can-1-ngu-the-rise-2-lumiere-ocean-crest-768x530-fdcb2ba4.jpg",
+    "type": "image"
+  },
+  {
+    "url": "https://masterisevietnam.com/wp-content/uploads/2026/07/mat-bang-can-1-ngu-1-the-rise-2-lumiere-ocean-crest-768x530.jpg",
+    "local": "assets/images/mat-bang-can-1-ngu-1-the-rise-2-lumiere-ocean-crest-768x530-8b5aa19f.jpg",
+    "type": "image"
+  },
+  {
+    "url": "https://masterisevietnam.com/wp-content/uploads/2026/07/mat-bang-can-2-ngu-the-rise-2-lumiere-ocean-crest-768x530.jpg",
+    "local": "assets/images/mat-bang-can-2-ngu-the-rise-2-lumiere-ocean-crest-768x530-342a400a.jpg",
+    "type": "image"
+  },
+  {
+    "url": "https://masterisevietnam.com/wp-content/uploads/2026/07/mat-bang-can-2-ngu-1-the-rise-2-lumiere-ocean-crest-768x530.jpg",
+    "local": "assets/images/mat-bang-can-2-ngu-1-the-rise-2-lumiere-ocean-crest-768x530-5e142405.jpg",
+    "type": "image"
+  },
+  {
+    "url": "https://masterisevietnam.com/wp-content/uploads/2026/07/mat-bang-can-3-ngu-the-rise-2-lumiere-ocean-crest-1-768x530.jpg",
+    "local": "assets/images/mat-bang-can-3-ngu-the-rise-2-lumiere-ocean-crest-1-768x530-93928481.jpg",
+    "type": "image"
+  },
+  {
+    "url": "https://masterisevietnam.com/wp-content/uploads/2026/07/mat-bang-can-3-ngu-1-the-rise-2-lumiere-ocean-crest-768x530.jpg",
+    "local": "assets/images/mat-bang-can-3-ngu-1-the-rise-2-lumiere-ocean-crest-768x530-5cb61fd6.jpg",
+    "type": "image"
+  },
+  {
+    "url": "https://masterisevietnam.com/wp-content/uploads/2026/07/mat-bang-can-4-ngu-lift-the-rise-2-lumiere-ocean-crest-768x530.jpg",
+    "local": "assets/images/mat-bang-can-4-ngu-lift-the-rise-2-lumiere-ocean-crest-768x530-9111e9de.jpg",
+    "type": "image"
+  },
+  {
+    "url": "https://masterisevietnam.com/wp-content/uploads/2026/07/phoi-canh-noi-that-lumiere-ocean-crest-768x541.jpeg",
+    "local": "assets/images/phoi-canh-noi-that-lumiere-ocean-crest-768x541-e9163d95.jpeg",
+    "type": "image"
+  },
+  {
+    "url": "https://masterisevietnam.com/wp-content/uploads/2026/07/noi-that-phong-khach-bep-lumiere-ocean-crest-1536x698.webp",
+    "local": "assets/images/noi-that-phong-khach-bep-lumiere-ocean-crest-1536x698-008c3e78.webp",
+    "type": "image"
+  },
+  {
+    "url": "https://masterisevietnam.com/wp-content/uploads/2026/07/noi-that-phong-ngu-lumiere-ocean-crest-768x480.webp",
+    "local": "assets/images/noi-that-phong-ngu-lumiere-ocean-crest-768x480-bbba63f1.webp",
+    "type": "image"
+  },
+  {
+    "url": "https://masterisevietnam.com/wp-content/uploads/2026/07/noi-that-phong-ngu-lon-lumiere-ocean-crest-768x480.webp",
+    "local": "assets/images/noi-that-phong-ngu-lon-lumiere-ocean-crest-768x480-113b3819.webp",
+    "type": "image"
+  },
+  {
+    "url": "https://masterisevietnam.com/wp-content/uploads/2026/07/mat-bang-can-duplex-the-rise-2-lumiere-ocean-crest-1536x1060.jpg",
+    "local": "assets/images/mat-bang-can-duplex-the-rise-2-lumiere-ocean-crest-1536x1060-e983fd04.jpg",
+    "type": "image"
+  },
+  {
+    "url": "https://masterisevietnam.com/wp-content/uploads/2026/07/mat-bang-tien-ich-lumiere-ocean-crest-1536x1060.webp",
+    "local": "assets/images/mat-bang-tien-ich-lumiere-ocean-crest-1536x1060-c0402aea.webp",
+    "type": "image"
+  },
+  {
+    "url": "https://masterisevietnam.com/wp-content/uploads/2026/07/top-view-lumiere-ocean-crest-1536x973.jpeg",
+    "local": "assets/images/top-view-lumiere-ocean-crest-1536x973-70c1c27c.jpeg",
+    "type": "image"
+  },
+  {
+    "url": "https://masterisevietnam.com/wp-content/uploads/2026/07/khu-gym-lumiere-ocean-crest-768x465.jpeg",
+    "local": "assets/images/khu-gym-lumiere-ocean-crest-768x465-88dada9a.jpeg",
+    "type": "image"
+  },
+  {
+    "url": "https://masterisevietnam.com/wp-content/uploads/2026/07/khu-vui-choi-tre-em-lumiere-ocean-crest-768x486.jpeg",
+    "local": "assets/images/khu-vui-choi-tre-em-lumiere-ocean-crest-768x486-1f6c0bc1.jpeg",
+    "type": "image"
+  },
+  {
+    "url": "https://masterisevietnam.com/wp-content/uploads/2026/07/be-boi-trong-nha-lumiere-ocean-crest-768x644.jpeg",
+    "local": "assets/images/be-boi-trong-nha-lumiere-ocean-crest-768x644-fc501f5f.jpeg",
+    "type": "image"
+  },
+  {
+    "url": "https://masterisevietnam.com/wp-content/uploads/2026/07/sanh-thang-may-lumiere-ocean-cres-768x975.jpeg",
+    "local": "assets/images/sanh-thang-may-lumiere-ocean-cres-768x975-4dd6c23e.jpeg",
+    "type": "image"
+  },
+  {
+    "url": "https://masterisevietnam.com/wp-content/uploads/2026/07/sanh-can-ho-lumiere-ocean-crest-768x1024.jpeg",
+    "local": "assets/images/sanh-can-ho-lumiere-ocean-crest-768x1024-e3213ddb.jpeg",
+    "type": "image"
+  },
+  {
+    "url": "https://masterisevietnam.com/wp-content/uploads/2026/07/be-boi-ngoai-troi-lumiere-ocean-crest-768x855.jpg",
+    "local": "assets/images/be-boi-ngoai-troi-lumiere-ocean-crest-768x855-a7c241dc.jpg",
+    "type": "image"
+  }
+]

@@ -1,0 +1,1 @@
+importScripts('https://www.gstatic.com/recaptcha/releases/DqDoLJqJmjhqr0vRwNZ2MCHA/recaptcha__en.js');
